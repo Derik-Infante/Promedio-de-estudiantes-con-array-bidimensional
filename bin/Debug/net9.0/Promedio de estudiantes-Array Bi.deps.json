@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Promedio de estudiantes-Array Bi/1.0.0": {
+        "runtime": {
+          "Promedio de estudiantes-Array Bi.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Promedio de estudiantes-Array Bi/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de estudiantes-Array Bi\bin\Debug\net9.0\Promedio de estudiantes-Array Bi.exe
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de estudiantes-Array Bi\bin\Debug\net9.0\Promedio de estudiantes-Array Bi.deps.json
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de estudiantes-Array Bi\bin\Debug\net9.0\Promedio de estudiantes-Array Bi.runtimeconfig.json
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de estudiantes-Array Bi\bin\Debug\net9.0\Promedio de estudiantes-Array Bi.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de estudiantes-Array Bi\bin\Debug\net9.0\Promedio de estudiantes-Array Bi.pdb
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de estudiantes-Array Bi\obj\Debug\net9.0\Promedio de estudiantes-Array Bi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de estudiantes-Array Bi\obj\Debug\net9.0\Promedio de estudiantes-Array Bi.AssemblyInfoInputs.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de estudiantes-Array Bi\obj\Debug\net9.0\Promedio de estudiantes-Array Bi.AssemblyInfo.cs
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de estudiantes-Array Bi\obj\Debug\net9.0\Promedio de estudiantes-Array Bi.csproj.CoreCompileInputs.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de estudiantes-Array Bi\obj\Debug\net9.0\Promedio de estudiantes-Array Bi.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de estudiantes-Array Bi\obj\Debug\net9.0\refint\Promedio de estudiantes-Array Bi.dll
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de estudiantes-Array Bi\obj\Debug\net9.0\Promedio de estudiantes-Array Bi.pdb
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de estudiantes-Array Bi\obj\Debug\net9.0\Promedio de estudiantes-Array Bi.genruntimeconfig.cache
+C:\Users\Ayrton Infante\Documents\Itla\Estructura Datos\Practicas\Promedio de estudiantes-Array Bi\obj\Debug\net9.0\ref\Promedio de estudiantes-Array Bi.dll
